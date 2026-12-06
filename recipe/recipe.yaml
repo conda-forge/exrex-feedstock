@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: exrex
-  version: "0.12.0"
+  version: "0.13.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 3f582add0700d4141e279625252e7a0655f9ad81feab3b8ab9077966668a2c99
+  sha256: 1f0fa2a330c0ca1ff001a17e6c1d04b43d45a757b1e70dc33d88795374f6f3a6
 
 build:
-  number: 2
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
